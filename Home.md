@@ -1,119 +1,65 @@
-# GitHub Wiki Setup Instructions
+# ProLinkLi Java Core Framework Wiki
 
-This folder contains markdown files that should be uploaded to your GitHub repository's wiki.
+Welcome to the comprehensive documentation for the ProLinkLi Java Core Framework! This wiki contains detailed guides, tutorials, and reference documentation.
 
-## 🚀 How to Set Up the Wiki
+## 🚀 Framework Features
 
-### Option 1: Manual Upload (Recommended)
+- **Spring Boot** - Production-ready framework with embedded server
+- **MyBatis** - Powerful SQL mapping framework with code generation
+- **Liquibase** - Database schema version control and migration
+- **PostgreSQL** - Robust relational database with Docker containerization
+- **Generic DAO Pattern** - Type-safe data access layer with automatic mapper integration
+- **Cross-Platform Support** - Works on Windows, macOS, and Linux
 
-1. **Navigate to your GitHub repository**
-2. **Click the "Wiki" tab**
-3. **Create new pages using the files in `docs/wiki/`**
+## 📖 Documentation Sections
 
-### Option 2: Clone Wiki Repository
-
-GitHub wikis are actually Git repositories that you can clone:
-
-```bash
-# Clone the wiki repository
-git clone https://github.com/USERNAME/REPOSITORY.git.wiki.git
-
-# Copy files from docs/wiki/ to the cloned wiki repo
-cp docs/wiki/*.md /path/to/cloned/wiki/
-
-# Push changes
-cd /path/to/cloned/wiki/
-git add .
-git commit -m "Add comprehensive documentation"
-git push origin master
-```
-
-## 📝 Wiki Pages to Create
-
-Copy the content from these files to create the corresponding wiki pages:
-
-| File | Wiki Page Name | Description |
-|------|----------------|-------------|
-| `Home.md` | Home | Main wiki landing page |
-| `Getting-Started.md` | Getting-Started | Platform-specific setup guide |
-| `DAO-Framework.md` | DAO-Framework | Complete DAO documentation |
-
-## 🔧 Additional Wiki Pages to Create
-
-You should also create these additional pages for a complete wiki:
-
-1. **Windows-Setup** - Copy content from `Getting-Started.md` Windows section
-2. **macOS-Setup** - Copy content from `Getting-Started.md` macOS section  
-3. **Linux-Setup** - Copy content from `Getting-Started.md` Linux section
-4. **Database-Management** - Create page for Liquibase & MyBatis
-5. **Troubleshooting** - Create page for common issues
-6. **Development-Guide** - Create page for dev workflows
-7. **Configuration** - Create page for app configuration
-8. **Contributing** - Create page for contribution guidelines
-
-## 🎯 Wiki Navigation Setup
-
-Once you create the pages, set up navigation in the Wiki sidebar by editing the `_Sidebar.md` file:
-
-```markdown
 ### Getting Started
-- [Home](Home)
-- [Getting Started](Getting-Started)
-- [Windows Setup](Windows-Setup)
-- [macOS Setup](macOS-Setup)
-- [Linux Setup](Linux-Setup)
+- **[Getting Started Guide](Getting-Started)** - Complete setup instructions for all platforms
+- **[Windows Setup](Windows-Setup)** - Detailed Windows-specific setup guide
+- **[macOS Setup](macOS-Setup)** - macOS-specific installation instructions
+- **[Linux Setup](Linux-Setup)** - Linux distribution-specific setup guides
 
-### Framework
-- [DAO Framework](DAO-Framework)
-- [Database Management](Database-Management)
-- [Configuration](Configuration)
+### Framework Usage
+- **[DAO Framework](DAO-Framework)** - Complete guide to the Generic DAO pattern
+- **[Database Management](Database-Management)** - Liquibase migrations and MyBatis code generation
+- **[Configuration](Configuration)** - Application configuration and profiles
+- **[Testing](Testing)** - Testing strategies and best practices
 
 ### Development
-- [Development Guide](Development-Guide)
-- [Troubleshooting](Troubleshooting)
-- [Contributing](Contributing)
-```
+- **[Development Guide](Development-Guide)** - Development workflows and commands
+- **[Project Structure](Project-Structure)** - Understanding the codebase organization
+- **[API Documentation](API-Documentation)** - REST API endpoints and usage
+- **[Debugging](Debugging)** - Debugging tips and troubleshooting
 
-## 📚 Content Templates
+### Advanced Topics
+- **[MyBatis Integration](MyBatis-Integration)** - Deep dive into MyBatis usage
+- **[Database Migrations](Database-Migrations)** - Advanced Liquibase patterns
+- **[Performance Tuning](Performance-Tuning)** - Optimization techniques
+- **[Deployment](Deployment)** - Production deployment strategies
 
-For pages not yet created, use this template:
+### Reference
+- **[Command Reference](Command-Reference)** - All available scripts and commands
+- **[Configuration Reference](Configuration-Reference)** - Complete configuration options
+- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
+- **[FAQ](FAQ)** - Frequently asked questions
 
-```markdown
-# Page Title
+### Contributing
+- **[Contributing Guide](Contributing)** - How to contribute to the project
+- **[Code Style](Code-Style)** - Coding standards and conventions
+- **[Development Setup](Development-Setup)** - Setting up development environment
 
-Brief description of what this page covers.
+## 🆘 Getting Help
 
-## Overview
+- **Issues**: [GitHub Issues](https://github.com/prolinkli/prolinkli-java-core/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/prolinkli/prolinkli-java-core/discussions)
+- **Wiki**: You're here! 📍
 
-Content overview here.
+## 🔗 Quick Links
 
-## Sections
-
-### Section 1
-Content here.
-
-### Section 2
-Content here.
-
-## Related Pages
-
-- [Related Page 1](Related-Page-1)
-- [Related Page 2](Related-Page-2)
-
----
-
-**Next**: Continue to [Next Page](Next-Page)
-```
-
-## 🔗 Link Updates
-
-After creating the wiki, update these files to use the correct wiki URLs:
-
-1. **README.md** - Update wiki links to point to your repository
-2. **windows/README.md** - Update wiki link
-
-Replace `../../wiki/` with `https://github.com/YOUR-USERNAME/YOUR-REPO/wiki/`
+- [Main Repository](https://github.com/prolinkli/prolinkli-java-core)
+- [Latest Release](https://github.com/prolinkli/prolinkli-java-core/releases/latest)
+- [Changelog](https://github.com/prolinkli/prolinkli-java-core/blob/main/CHANGELOG.md)
 
 ---
 
-**📝 Note**: The wiki files in this folder are ready to copy-paste into your GitHub wiki pages. 
+**📚 Need something specific?** Use the search function or browse the navigation menu above. 
