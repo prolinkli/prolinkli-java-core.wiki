@@ -5,56 +5,56 @@
 - [🔍 Framework Overview](Framework-Overview)
 
 ## 🚀 Getting Started
-- [⚡ Getting Started](getting-started/Getting-Started)
-- [🛠️ Setup Guide](getting-started/Setup-Guide)
-- [🪟 Windows Setup](getting-started/Windows-Setup)
-- [🍎 macOS Setup](getting-started/macOS-Setup)
-- [🐧 Linux Setup](getting-started/Linux-Setup)
+- [⚡ Getting Started](Getting-Started)
+- [🛠️ Setup Guide](Setup-Guide)
+- [🪟 Windows Setup](Windows-Setup)
+- [🍎 macOS Setup](macOS-Setup)
+- [🐧 Linux Setup](Linux-Setup)
 
 ## 🔒 Authentication & Security
-- [🔑 Authentication Framework](authentication/Authentication-Framework)
-- [🛡️ Auth Providers](authentication/Auth-Providers)
-- [🎫 JWT System](authentication/JWT-System)
-- [👤 User Management](authentication/User-Management)
-- [🔐 Secret Management](authentication/Secret-Management)
+- [🔑 Authentication Framework](Authentication-Framework)
+- [🛡️ Auth Providers](Auth-Providers)
+- [🎫 JWT System](JWT-System)
+- [👤 User Management](User-Management)
+- [🔐 Secret Management](Secret-Management)
 
 ## 💾 Database & Data Access
-- [🗄️ DAO Framework](database/DAO-Framework)
-- [📊 Database Management](database/Database-Management)
-- [🔄 MyBatis Integration](database/MyBatis-Integration)
-- [🚀 Liquibase Migrations](database/Liquibase-Migrations)
-- [📋 Database Migrations](database/Database-Migrations)
+- [🗄️ DAO Framework](DAO-Framework)
+- [📊 Database Management](Database-Management)
+- [🔄 MyBatis Integration](MyBatis-Integration)
+- [🚀 Liquibase Migrations](Liquibase-Migrations)
+- [📋 Database Migrations](Database-Migrations)
 
 ## ⚙️ Configuration
-- [🎛️ Configuration System](configuration/Configuration-System)
-- [⚙️ Configuration](configuration/Configuration)
-- [🔗 Configuration Properties](configuration/Configuration-Properties)
-- [📖 Configuration Reference](configuration/Configuration-Reference)
+- [🎛️ Configuration System](Configuration-System)
+- [⚙️ Configuration](Configuration)
+- [🔗 Configuration Properties](Configuration-Properties)
+- [📖 Configuration Reference](Configuration-Reference)
 
 ## 🧰 Development
-- [🔧 Development Guide](development/Development-Guide)
-- [🏗️ Development Setup](development/Development-Setup)
-- [🔄 Development Workflow](development/Development-Workflow)
-- [📝 Code Generation](development/Code-Generation)
-- [📋 Code Style](development/Code-Style)
-- [🧪 Testing Guide](development/Testing-Guide)
-- [🧪 Testing](development/Testing)
-- [🐛 Debugging](development/Debugging)
-- [⚡ Performance Tuning](development/Performance-Tuning)
-- [🤝 Contributing](development/Contributing)
+- [🔧 Development Guide](Development-Guide)
+- [🏗️ Development Setup](Development-Setup)
+- [🔄 Development Workflow](Development-Workflow)
+- [📝 Code Generation](Code-Generation)
+- [📋 Code Style](Code-Style)
+- [🧪 Testing Guide](Testing-Guide)
+- [🧪 Testing](Testing)
+- [🐛 Debugging](Debugging)
+- [⚡ Performance Tuning](Performance-Tuning)
+- [🤝 Contributing](Contributing)
 
 ## 📚 API & Reference
-- [🌐 REST API](api/REST-API)
-- [📋 API Documentation](api/API-Documentation)
-- [📦 Project Structure](api/Project-Structure)
-- [⌨️ Command Reference](api/Command-Reference)
+- [🌐 REST API](REST-API)
+- [📋 API Documentation](API-Documentation)
+- [📦 Project Structure](Project-Structure)
+- [⌨️ Command Reference](Command-Reference)
 
 ## 🚀 Deployment
-- [☁️ Deployment](deployment/Deployment)
+- [☁️ Deployment](Deployment)
 
 ## 🆘 Support
-- [❓ FAQ](support/FAQ)
-- [🔧 Troubleshooting](support/Troubleshooting)
+- [❓ FAQ](FAQ)
+- [🔧 Troubleshooting](Troubleshooting)
 
 ---
 ### 📞 Need Help?

@@ -4,32 +4,32 @@ Welcome to the comprehensive documentation for the ProLinkLi Java Core Framework
 
 ## 📁 Documentation Organization
 
-This wiki is organized into topical folders for better navigation:
+This wiki uses a **flat file structure** as required by GitHub wikis, but content is organized topically using naming conventions:
 
-### 🚀 **Getting Started** (`/getting-started/`)
+### 🚀 **Getting Started** 
 - Platform-specific setup guides
-- Initial configuration
+- Initial configuration  
 - First steps with the framework
 
-### 🔒 **Authentication & Security** (`/authentication/`)
+### 🔒 **Authentication & Security**
 - Authentication framework
 - JWT system implementation
 - User management
 - Security providers
 - Secret management
 
-### 💾 **Database & Data Access** (`/database/`)
+### 💾 **Database & Data Access**
 - Generic DAO framework
 - MyBatis integration
 - Database migrations with Liquibase
 - Data access patterns
 
-### ⚙️ **Configuration** (`/configuration/`)
+### ⚙️ **Configuration**
 - Application configuration
 - Environment-specific settings
 - Configuration properties reference
 
-### 🧰 **Development** (`/development/`)
+### 🧰 **Development**
 - Development workflows
 - Testing strategies
 - Code style and standards
@@ -37,27 +37,27 @@ This wiki is organized into topical folders for better navigation:
 - Performance tuning
 - Contributing guidelines
 
-### 📚 **API & Reference** (`/api/`)
+### 📚 **API & Reference**
 - REST API documentation
 - Command reference
 - Project structure
 - Technical specifications
 
-### 🚀 **Deployment** (`/deployment/`)
+### 🚀 **Deployment**
 - Production deployment guides
 - Containerization
 - CI/CD pipelines
 
-### 🆘 **Support** (`/support/`)
+### 🆘 **Support**
 - Frequently asked questions
 - Troubleshooting guides
 - Common issues and solutions
 
 ## 🔗 Quick Links
 
-- **Start Here**: [Getting Started](getting-started/Getting-Started.md)
-- **Framework Overview**: [Framework Overview](Framework-Overview.md)
-- **Main Features**: [DAO Framework](database/DAO-Framework.md)
+- **Start Here**: [Getting Started](Getting-Started)
+- **Framework Overview**: [Framework Overview](Framework-Overview)
+- **Main Features**: [DAO Framework](DAO-Framework)
 
 ## 🆘 Getting Help
 
