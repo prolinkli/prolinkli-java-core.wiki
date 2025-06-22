@@ -42,6 +42,7 @@
 - [🐛 Debugging](Debugging)
 - [⚡ Performance Tuning](Performance-Tuning)
 - [🤝 Contributing](Contributing)
+- [🔎 Reviewing](Reviewing)
 
 ## 📚 API & Reference
 - [🌐 REST API](REST-API)

@@ -464,6 +464,8 @@ Once you have the framework running:
 2. **[Database Management](Database-Management)** - Understand Liquibase and MyBatis
 3. **[Development Guide](Development-Guide)** - Explore development workflows
 4. **[Configuration](Configuration)** - Customize application settings
+5. **[Contributing Guide](Contributing)** - Learn how to contribute to the project
+6. **[Reviewing Guidelines](Reviewing)** - Understand our code review process
 
 ## 🆘 Getting Help
 

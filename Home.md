@@ -54,6 +54,7 @@ Welcome to the comprehensive documentation for the ProLinkLi Java Core Framework
 
 ### Contributing
 - **[Contributing Guide](Contributing)** - How to contribute to the project
+- **[Reviewing Guidelines](Reviewing)** - How to review pull requests
 - **[Code Style](Code-Style)** - Coding standards and conventions
 - **[Development Setup](Development-Setup)** - Setting up development environment
 
