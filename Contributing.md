@@ -32,11 +32,22 @@ Then, create a new branch for your task. We use the following naming convention:
 git checkout -b [type]/[short-description]
 ```
 
-### 2. Make Your Changes
+### 2. Keep Pull Requests Small and Focused
+
+It is always better to split your work into smaller, incremental pull requests rather than submitting one massive PR. If you are working on a large feature from a GitHub Issue, break it down into logical sub-tasks that can be merged independently.
+
+This approach has several advantages:
+
+-   **Easier Reviews**: Smaller PRs are significantly faster and easier for others to review, which means your code gets merged more quickly.
+-   **Increased Productivity**: Completing and merging several small PRs helps you feel more productive and see your progress clearly.
+-   **Simpler Problem-Solving**: It forces you to break down a large problem into smaller, more manageable pieces, making the overall task less daunting.
+-   **Easier Collaboration**: If you get blocked or need to take time off, it's much easier for another developer to pick up a small, well-defined task than to untangle a large, half-finished feature.
+
+### 3. Make Your Changes
 
 Write your code, following the project's [Code Style](Code-Style).
 
-### 3. Commit Your Changes
+### 4. Commit Your Changes
 
 Commit your changes with clear, descriptive messages. Be mindful of what you commit. Your commits should be atomic and contain only relevant changes.
 
@@ -51,7 +62,7 @@ Commit your changes with clear, descriptive messages. Be mindful of what you com
 - **Temporary Script Changes**: Do not commit changes to helper scripts (e.g., `start-dev.sh`) if you only added temporary arguments for your own use case.
 - **Unrelated Changes**: Avoid mixing unrelated changes in a single commit.
 
-### 4. Push Your Branch
+### 5. Push Your Branch
 
 Once your changes are committed, push your branch to the remote repository.
 
@@ -60,13 +71,22 @@ Once your changes are committed, push your branch to the remote repository.
 git push origin [branch-name]
 ```
 
-### 5. Create a Pull Request
+### 6. Create a Pull Request
 
 After pushing your branch, go to the repository on GitHub. You will see a prompt to create a pull request from your new branch.
 
 1.  **Title**: Write a clear, concise title.
 2.  **Description**: Provide a detailed description of the changes. Explain *what* you changed and *why*. If it resolves an issue, link the issue number (e.g., `Closes #123`).
 3.  **Reviewers**: Request a review from one or more team members.
+
+## 🤝 The Spirit of Contribution
+
+Contribution is a two-way street built on mutual respect. Your pull request is the start of a conversation aimed at improving the project for everyone.
+
+- **Be Open to Feedback**: Reviews are a core part of our process. They are meant to ensure the project is successful, and by extension, that you are successful too.
+- **Don't Take It Personally**: It's easy to feel that feedback on your code is personal criticism. Remember that the goal is to create better software together. A review might feel discouraging at times, but it's one of the fastest ways to grow as a developer.
+- **Communicate Clearly**: In your PR description, explain the "what" and the "why" of your change. This context helps reviewers understand your approach and provide better feedback.
+- **Show Respect**: The reviewer is investing their time to help you and the project succeed. Just as they should be respectful in their feedback, engage in the conversation with a positive and collaborative attitude.
 
 ## 🔎 The Review Process
 

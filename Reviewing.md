@@ -2,6 +2,29 @@
 
 This guide provides a structured approach to reviewing pull requests (PRs) for the ProLinkLi Java Core Framework. The goal of a code review is not just to find faults, but to ensure collective code ownership, share knowledge, and improve the overall quality of our software.
 
+## The Human Element: A Two-Way Street
+
+Successful code reviews depend on empathy and mutual respect from everyone involved.
+
+### For the Reviewer: Be a Coach, Not a Critic
+
+Remember that we are all a team. The goal is to make not only the software better but each other better developers. Frame your feedback constructively and respectfully.
+
+- **Assume good intent**: Your teammate has done their best.
+- **Be kind and empathetic**: Phrase comments as suggestions, not demands.
+- **Explain your reasoning**: Link to documentation or explain *why* a change is needed.
+
+**Instead of:** "This is wrong."
+**Try:** "Could you clarify the reasoning here? My understanding was that we handle this differently because of X."
+
+### For the Author: Embrace the Opportunity for Growth
+
+Receiving feedback is a gift that helps you grow. Reviews are meant to ensure that the project is successful, and by extension, that you are successful too.
+
+- **Don't take it personally**: Feedback is about the code, not about you. Reviews may feel discouraging at times, but they are a fast track to becoming a better developer.
+- **Seek to understand**: If a comment is unclear, ask for clarification.
+- **Show respect**: The reviewer is investing their time to help you and the project succeed. A healthy review process is built on mutual respect.
+
 ## Review Workflow
 
 Follow this linear roadmap when reviewing a PR. The process is divided into three phases, starting with the most critical issues.
